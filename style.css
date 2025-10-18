@@ -1,0 +1,235 @@
+@import url("https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Sansation", sans-serif;
+  font-style: normal;
+  padding: 1rem;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+ul {
+  list-style: none;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+/* Bio Section */
+.bio div {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding: 0.45rem;
+}
+
+.bio h1 {
+  margin: 1.55rem 0;
+  font-size: 2.5rem;
+}
+
+.bio p {
+  font-size: 1.25rem;
+  color: #666;
+}
+
+/* Detail Section */
+.detail > div {
+  margin-bottom: 2.5rem;
+}
+
+.detail h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.detail h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Projects */
+.Projects p {
+  cursor: pointer;
+  margin-top: 0.75rem;
+  margin-left: 0.5rem;
+  font-size: 1.15rem;
+}
+
+.Projects p:hover {
+  color: #0066cc;
+}
+
+/* Experience */
+.experience > div {
+  margin-bottom: 1.5rem;
+  margin-left: 0.5rem;
+}
+
+.first p,
+.first a,
+.second p,
+.second a {
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.first a,
+.second a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.first a:hover,
+.second a:hover {
+  text-decoration: underline;
+}
+
+/* Education */
+.education p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.courses {
+  font-weight: bold;
+  font-size: 1.15rem;
+  margin-top: 1.5rem;
+}
+
+.education ul {
+  margin-left: 0;
+  margin-top: 0.5rem;
+}
+
+.education ul li {
+  margin-top: 0.5rem;
+  line-height: 1.5;
+}
+
+/* Reviews */
+.reviews {
+  margin-top: 3rem;
+}
+
+.reviews h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+}
+
+.review {
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #f9f9f9;
+}
+
+.review p {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.review p:last-child {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Footer */
+footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  color: #666;
+}
+
+/* Tablet Styles */
+@media (min-width: 768px) {
+  body {
+    padding: 2rem;
+  }
+
+  nav {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-links {
+    flex-direction: row;
+    gap: 2rem;
+  }
+
+  .bio h1 {
+    font-size: 3rem;
+  }
+
+  .bio p {
+    font-size: 1.5rem;
+  }
+
+  .detail {
+    min-width: 90vw;
+
+    margin: 0 auto;
+  }
+
+  .reviews {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .reviews h2 {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    padding: 2rem 4rem;
+  }
+
+  .detail {
+    max-width: 1100px;
+    gap: 1rem;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+  }
+
+  .reviews {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .review {
+    margin-bottom: 0;
+  }
+}
